@@ -7,7 +7,28 @@ You will need to install the following build dependencies on your system below:
 
 Yarn is used to install the node packages such as webpack and lint. Hugo is used to build the site and view a demo of what the site will look like. These tools help streamline the javascript and css.
 
-Below is an adaptation of documentation written by [Jonathan Burns](https://github.com/jhburns) from UXSoc ChapmanU:
+## Quick Setup
+
+Once you install the above dependencies, do the following in a command-line terminal:
+
+```
+$ git clone https://github.com/UXSoc/jta-francesto/
+$ cd jta-francesto
+$ cd themes/hugo-jta-theme
+$ yarn install
+$ cd ../..
+$ hugo server
+```
+
+Then open another terminal to run webpack. Go into the `hugo-jta-theme` folder:
+```
+$ cd jta-francesto/themes/hugo-jta-theme
+$ yarn run watch
+```
+
+Keep both terminals running, then you're done. You can view the site on `localhost:1313`. You can open the project folder `jta-francesto` in your favorite IDE like WebStorm or a text editor like Sublime or Atom.
+
+If you haven't dealt with using node packages to compile your front-end code, below is an adaptation of documentation written by [Jonathan Burns](https://github.com/jhburns) from UXSoc ChapmanU that explains it quite well:
 
 ## Compiling the javascript and scss files
 
